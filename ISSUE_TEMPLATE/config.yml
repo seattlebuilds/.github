@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: SeattleBuilds Playbook & Operating Vocabulary
     url: https://seattlebuilds.ai/vocabulary/
-    about: Read the 14-term operating vocabulary and calm async defaults before opening an issue.
+    about: Read the 14-term operating vocabulary and Steady Pace Defaults before opening an issue.
   - name: Adopt SeattleBuilds in Your Repo
     url: https://seattlebuilds.ai/adopt/
     about: Grab the Link-and-Override starter templates for your own project.

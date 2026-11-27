@@ -17,7 +17,7 @@ We optimize for **calm, async-first collaboration**:
 
 ---
 
-## Default Cadence (Calm Async)
+## Steady Pace Defaults
 
 Unless a specific participating repo overrides these locally:
 
