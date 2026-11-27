@@ -1,0 +1,37 @@
+name: Request for Feedback
+description: Ask for early reaction on an idea, draft outline, UX flow, or direction before committing.
+title: "[RFF] "
+labels: ["request-for-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A **Request for Feedback** is lightweight by design. Share rough edges early so you don't polish the wrong thing.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: What Are You Exploring?
+      description: Link a draft, sketch, or describe the idea in a few sentences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: questions
+    attributes:
+      label: Specific Questions for Reviewers
+      description: Tell reviewers what kind of reaction you want (e.g., direction check, blind spots, tone—not nitpicks yet).
+      placeholder: |
+        1. Does this framing make sense for newcomers?
+        2. Are there obvious edge cases I'm missing?
+    validations:
+      required: true
+
+  - type: input
+    id: horizon
+    attributes:
+      label: Feedback Horizon
+      description: Optional. When are you hoping to decide or move forward? (Keep project Review Windows in mind.)
+      placeholder: e.g., Next weekly triage or by Friday
+    validations:
+      required: false

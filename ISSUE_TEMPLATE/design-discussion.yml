@@ -1,0 +1,49 @@
+name: Design Discussion
+description: Agree on the shape, constraints, trade-offs, and Definition of Done before writing code or docs.
+title: "[Design] "
+labels: ["design-discussion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use a **Design Discussion** before investing heavy effort in a feature, standard, attestation rule, or guide.
+        See [seattlebuilds.ai/vocabulary](https://seattlebuilds.ai/vocabulary/) for how this fits the contributor arc.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What are we trying to solve, and who does it help?
+      placeholder: Keep it to 2–4 plain sentences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Shape
+      description: Outline the approach, key constraints, and any trade-offs you've considered.
+      placeholder: What does the change look like? What alternatives did you rule out?
+    validations:
+      required: true
+
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Out of Scope (Non-Goals)
+      description: What are we explicitly NOT tackling in this slice?
+      placeholder: Keeping scope bounded makes review fast and calm.
+    validations:
+      required: false
+
+  - type: textarea
+    id: dod
+    attributes:
+      label: Proposed Definition of Done
+      description: Concrete checklist that tells both contributor and maintainer when this is genuinely complete.
+      value: |
+        - [ ] Agreed scope implemented cleanly
+        - [ ] Tested or verified locally
+        - [ ] Relevant docs/templates updated
+    validations:
+      required: true
