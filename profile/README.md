@@ -2,7 +2,7 @@
 
 **Open-source standards and volunteer engineering practices built in Seattle.**
 
-SeattleBuilds is a Standards & Playbook Hub—not a code monolith. We publish clear, reusable practices for organizing open-source and volunteer technical contributions across projects hosted out of [SURF Incubator](https://www.surfincubator.com/) and centered on the **Seattle Secure AI Alliance** community.
+SeattleBuilds is a Standards & Playbook Hub—not a code monolith. Anchored in **[Clarity, Craft, and Courage](https://seattlebuilds.ai/philosophy/)**, we publish clear, reusable practices for organizing open-source and volunteer technical contributions across projects hosted out of [SURF Incubator](https://www.surfincubator.com/) and centered on the **Seattle Secure AI Alliance** community.
 
 Read the full playbook at **[seattlebuilds.ai](https://seattlebuilds.ai)**.
 

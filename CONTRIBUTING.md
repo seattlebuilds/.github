@@ -2,18 +2,18 @@
 
 Welcome to **SeattleBuilds**. These guidelines apply to the `seattlebuilds` organization repos (`.github` and `seattlebuilds.ai`) and serve as the baseline reference for participating Seattle Secure AI Alliance and SURF Incubator projects.
 
-For the full operating vocabulary and rationale, read **[seattlebuilds.ai](https://seattlebuilds.ai)**.
+Everything we ship is anchored in **[Clarity, Craft, and Courage](https://seattlebuilds.ai/philosophy/)**: face reality without hype, honor functional honesty over vanity, and finish bounded work that lasts. For the full operating vocabulary and rationale, read **[seattlebuilds.ai](https://seattlebuilds.ai)**.
 
 ---
 
 ## Ways of Working
 
-We optimize for **calm, async-first collaboration**:
+We pair **Clarity, Craft, and Courage** with steady, async-first collaboration:
 
-- **Issue before PR:** Open a *Design Discussion* or *Request for Feedback* before investing heavy effort on anything beyond a typo or broken link.
-- **Small, bounded scopes:** One clear change per PR beats a sprawling rewrite every time.
-- **Plain text over silos:** Standards live in readable Markdown files, not locked inside proprietary dashboards.
-- **Explicit boundaries:** Maintainers are volunteers with day jobs and lives. Clear cadences protect everyone's time.
+- **Clarity — Issue before PR:** Open a *Design Discussion* or *Request for Feedback* before investing heavy effort on anything beyond a typo or broken link.
+- **Craft — Small, bounded scopes:** One clear, functionally honest change per PR beats a sprawling rewrite or drive-by AI dump every time.
+- **Craft — Plain text over silos:** Standards live in readable Markdown files, not locked inside proprietary dashboards or chat scrollback.
+- **Courage — Explicit boundaries:** Maintainers are volunteers with day jobs and lives. Clear cadences and honest *Stepping Back* notes protect everyone's time.
 
 ---
 
