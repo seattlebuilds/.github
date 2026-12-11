@@ -1,0 +1,56 @@
+name: Mentee Task
+description: Scope a bounded student mentoring project or task with clear acceptance criteria and a strict Definition of Done.
+title: "[Mentee] "
+labels: ["mentee-task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to define a bounded mentoring task before starting work.
+        Move the card through **Todo → In Progress → Review → Done** on the `seattlebuilds Cohort & Content Board`.
+
+  - type: input
+    id: owner
+    attributes:
+      label: Mentee / Owner
+      description: Who owns this task?
+      placeholder: Name or GitHub handle (e.g., Srijan Gupta, Jingming Yang)
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal & Context
+      description: What problem does this solve, and why does it matter?
+      placeholder: Keep it to 2–4 plain sentences. Mention whether this is CRA-scoped or targets a specific repo.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Concrete, verifiable outcomes that prove this slice works as intended.
+      placeholder: |
+        - Criterion 1
+        - Criterion 2
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      description: Check every item before moving this issue from Review to Done.
+      options:
+        - label: Scoped to this issue and agreed acceptance criteria
+          required: false
+        - label: Clear notes, PR, or artifact link attached
+          required: false
+        - label: Verified locally without regressions
+          required: false
+        - label: No unrequested scope creep (follow-up ideas logged as separate issues)
+          required: false
+        - label: Key trade-offs and constraints documented
+          required: false

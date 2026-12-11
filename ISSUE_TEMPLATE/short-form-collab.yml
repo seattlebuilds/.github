@@ -1,0 +1,61 @@
+name: Short-Form Video Collab
+description: Track a TikTok or YouTube Shorts collaboration from hook and shoot notes through edit review and publish.
+title: "[Shorts] "
+labels: ["short-form-collab"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to plan and track short-form video collaborations (**TikTok** and **YouTube Shorts**) on the `seattlebuilds Cohort & Content Board`.
+
+  - type: input
+    id: collaborator
+    attributes:
+      label: Creator / Collaborator
+      description: Primary creator or collaborator for this clip.
+      placeholder: e.g., Abdi Adan
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Where will this short-form video be published?
+      options:
+        - TikTok
+        - YouTube Shorts
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: hook
+    attributes:
+      label: Hook & Angle
+      description: Opening 3-second hook, core takeaway, and target audience.
+      placeholder: What stops the scroll, and what is the single takeaway?
+    validations:
+      required: true
+
+  - type: textarea
+    id: shoot-notes
+    attributes:
+      label: Shoot & Edit Notes
+      description: Location, framing, B-roll/screen capture, captions, audio notes, or links to raw cuts.
+      placeholder: Keep notes brief and actionable.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Initial Status
+      description: Starting column on the Cohort & Content Board.
+      options:
+        - Todo
+        - In Progress
+        - Review
+        - Done
+    validations:
+      required: true
